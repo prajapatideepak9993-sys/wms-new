@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Warehouse Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+    <div id="app">
+        <!-- Dashboard / Auth will be injected here -->
+        <header class="navbar">
+            <div class="logo">
+                <i data-lucide="package"></i>
+                <span>WMS Pro</span>
+            </div>
+            <nav>
+                <button id="login-btn" class="btn-primary">Login</button>
+            </nav>
+        </header>
+
+        <main class="hero">
+            <h1>Streamline Your Warehouse Operations</h1>
+            <p>Real-time tracking, inventory management, and seamless logistics.</p>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i data-lucide="box"></i>
+                    <h3>Inventory</h3>
+                    <p>Track stock levels in real-time.</p>
+                </div>
+                <div class="stat-card">
+                    <i data-lucide="truck"></i>
+                    <h3>Shipments</h3>
+                    <p>Manage inward and outward goods.</p>
+                </div>
+                <div class="stat-card">
+                    <i data-lucide="bar-chart-3"></i>
+                    <h3>Analytics</h3>
+                    <p>Get insights into your operations.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="js/app.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
